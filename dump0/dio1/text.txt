@@ -1,0 +1,35 @@
+digraph graphname 
+{
+bgcolor="#0a0e17"; rankdir=LR;
+node [shape=box, style="filled,rounded",color = "#00fff9" fillcolor="#12172b", fontcolor = "#37e4f4" fontname="Comic Sans MS"];edge [color="#b026ff", penwidth=1.5, arrowsize=0.8];z0 [shape=Mrecord,label="data = 103|next = 1 | prev = 10"]
+z1 [shape=Mrecord,label="data = 0|next = 2 | prev = 0"]
+z0->z1 [weight=1000];
+z2 [shape=Mrecord,label="data = 1|next = 3 | prev = 1"]
+z1->z2 [weight=1000];
+z3 [shape=Mrecord,label="data = 4|next = 4 | prev = 2"]
+z2->z3 [weight=1000];
+z4 [shape=Mrecord,label="data = 9|next = 5 | prev = 3"]
+z3->z4 [weight=1000];
+z5 [shape=Mrecord,label="data = 16|next = 6 | prev = 4"]
+z4->z5 [weight=1000];
+z6 [shape=Mrecord,label="data = 25|next = 7 | prev = 5"]
+z5->z6 [weight=1000];
+z7 [shape=Mrecord,label="data = 36|next = 8 | prev = 6"]
+z6->z7 [weight=1000];
+z8 [shape=Mrecord,label="data = 49|next = 9 | prev = 7"]
+z7->z8 [weight=1000];
+z9 [shape=Mrecord,label="data = 64|next = 10 | prev = 8"]
+z8->z9 [weight=1000];
+z10 [shape=Mrecord,label="data = 81|next = 0 | prev = 9"]
+z9->z10 [weight=1000];
+z0->z10
+z10->z9
+z9->z8
+z8->z7
+z7->z6
+z6->z5
+z5->z4
+z4->z3
+z3->z2
+z2->z1
+}

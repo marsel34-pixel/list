@@ -1,0 +1,42 @@
+digraph graphname 
+{
+bgcolor="#0a0e17"; rankdir=LR;
+node [shape=box, style="filled,rounded",color = "#00fff9" fillcolor="#12172b", fontcolor = "#37e4f4" fontname="Comic Sans MS"];edge [color="#b026ff", penwidth=1.5, arrowsize=0.8];z0 [shape=Mrecord,label="data = -1092742008|next = 1 | prev = 10"]
+z1 [shape=Mrecord,label="data = 0|next = 2 | prev = 0"]
+z0->z1 [weight=1000][dir = both];
+z2 [shape=Mrecord,label="data = 1|next = 3 | prev = 1"]
+z1->z2 [weight=1000][dir = both];
+z3 [shape=Mrecord,label="data = 4|next = 4 | prev = 2"]
+z2->z3 [weight=1000][dir = both];
+z4 [shape=Mrecord,label="data = 9|next = 5 | prev = 3"]
+z3->z4 [weight=1000][dir = both];
+z5 [shape=Mrecord,label="data = 16|next = 6 | prev = 4"]
+z4->z5 [weight=1000][dir = both];
+z6 [shape=Mrecord,label="data = 25|next = 7 | prev = 5"]
+z5->z6 [weight=1000][dir = both];
+z7 [shape=Mrecord,label="data = 36|next = 8 | prev = 6"]
+z6->z7 [weight=1000][dir = both];
+z8 [shape=Mrecord,label="data = 49|next = 9 | prev = 7"]
+z7->z8 [weight=1000][dir = both];
+z9 [shape=Mrecord,label="data = 64|next = 10 | prev = 8"]
+z8->z9 [weight=1000][dir = both];
+z10 [shape=Mrecord,label="data = 81|next = 0 | prev = 9"]
+z9->z10 [weight=1000][dir = both];
+z10->z0 [weight=1][dir = both];
+{ e11[color = "#18c627" fillcolor="#1b321d", fontcolor = "#db6d1f" shape=Mrecord,label="data = PZ|next = -12 | prev = -1"]e12 [color = "#18c627" fillcolor="#1b321d", fontcolor = "#db6d1f" shape=Mrecord,label="data = PZ|next = -13 | prev = -1"]
+e11->e12 ;
+e13 [color = "#18c627" fillcolor="#1b321d", fontcolor = "#db6d1f" shape=Mrecord,label="data = PZ|next = -14 | prev = -1"]
+e12->e13 ;
+e14 [color = "#18c627" fillcolor="#1b321d", fontcolor = "#db6d1f" shape=Mrecord,label="data = PZ|next = -15 | prev = -1"]
+e13->e14 ;
+e15 [color = "#18c627" fillcolor="#1b321d", fontcolor = "#db6d1f" shape=Mrecord,label="data = PZ|next = -16 | prev = -1"]
+e14->e15 ;
+e16 [color = "#18c627" fillcolor="#1b321d", fontcolor = "#db6d1f" shape=Mrecord,label="data = PZ|next = -17 | prev = -1"]
+e15->e16 ;
+e17 [color = "#18c627" fillcolor="#1b321d", fontcolor = "#db6d1f" shape=Mrecord,label="data = PZ|next = -18 | prev = -1"]
+e16->e17 ;
+e18 [color = "#18c627" fillcolor="#1b321d", fontcolor = "#db6d1f" shape=Mrecord,label="data = PZ|next = -19 | prev = -1"]
+e17->e18 ;
+e19 [color = "#18c627" fillcolor="#1b321d", fontcolor = "#db6d1f" shape=Mrecord,label="data = PZ|next = -20 | prev = -1"]
+e18->e19 ;
+}}

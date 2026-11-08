@@ -1,0 +1,8 @@
+digraph graphname 
+{
+bgcolor="#0a0e17"; rankdir=LR;
+node [shape=box, style="filled,rounded",color = "#00fff9" fillcolor="#12172b", fontcolor = "#37e4f4" fontname="Comic Sans MS"];edge [color="#b026ff", penwidth=1.5, arrowsize=0.8];z0 [shape=Mrecord,label="data = 103|next = 1 | prev = 1"]
+z1 [shape=Mrecord,label="data = 0|next = 0 | prev = 0"]
+z0->z1 [weight=1000];
+z0->z1
+}

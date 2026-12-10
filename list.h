@@ -30,11 +30,3 @@ int pushByAdress(List *list, int adress, int data);
 int popByAdress(List *list, int adress);
 int getAnotherAdress(List *list, int adress, int move);
 
-#ifdef WorkedVerifier
-int verifier(List* list);
-
-
-FILE* htmlInit(List *list);
-void addDumpToHtml(List *list, const char* namePng, const char* ErrorMessage);
-void EndWorkWithHtml(List *list);
-#endif

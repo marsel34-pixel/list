@@ -3,8 +3,20 @@
 #include <time.h>
 #include <random>
 #include <string.h>
+
+#ifdef WorkedVerifier
+static int verifier(List* list);
+
+
+static FILE* htmlInit(List *list);
+static void addDumpToHtml(List *list, const char* namePng, const char* ErrorMessage);
+void EndWorkWithHtml(List *list);
+#endif
+
 void initialize(List *list, int startSize)
 {
+    assert(list);
+
     static int timeStart = 1000;
     list->startEmpty = 1;
     //printf("time = %d", timeStart);
@@ -155,8 +167,15 @@ int getAnotherAdress(List *list, int adress, int move)
 }
 void endWorkWithList(List *list)
 {
+    assert(list);
+    
+    assert(list->data);
     free(list->data);
+    
+    assert(list->next);
     free(list->next);
+
+    assert(list->prev);
     free(list->prev);
 
     #ifdef WorkedVerifier
@@ -165,7 +184,7 @@ void endWorkWithList(List *list)
 }
 #ifdef WorkedVerifier
 
-int verifier(List* list)
+static int verifier(List* list)
 {
     if (list == NULL)
     {
@@ -204,6 +223,9 @@ int verifier(List* list)
 
 void ListDump(List *list, const char* ErrorMasage)
 {
+    assert(list);
+    assert(ErrorMasage);
+    
     static int numberPng = 0;
     numberPng++;
     char bufferForComand[40] = {};
@@ -285,8 +307,9 @@ void ListDump(List *list, const char* ErrorMasage)
     addDumpToHtml(list, bufferForComand ,ErrorMasage);
 }
 
-FILE* htmlInit(List *list)
+static FILE* htmlInit(List *list)
 {
+    assert(list);
     static int numberFiles = 0;
     char bufName[100] = {};
     if (numberFiles == 0)
@@ -390,8 +413,11 @@ FILE* htmlInit(List *list)
     return htmlFile;
 }
 
-void addDumpToHtml(List *list, const char* namePng, const char* ErrorMessage)
+static void addDumpToHtml(List *list, const char* namePng, const char* ErrorMessage)
 {
+    assert(list);
+    assert(namePng);
+    assert(ErrorMessage);
     //fprintf(list->dumpFile, "<p> suka</p><p> </p>\n");
     fprintf(list->dumpFile, "<head> <meta charset=\"UTF-8\"> <h1> %s </h1> </head>\n", ErrorMessage);
     

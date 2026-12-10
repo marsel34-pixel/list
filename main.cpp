@@ -51,6 +51,7 @@ int main()
     }
     ListDump(&list1, "i like vadims");
     endWorkWithList(&list1);
+    //verifier(&list1);
     //endWorkWithList(&list2);
     //EndWorkWithHtml(html, "vadim.html");
 }
